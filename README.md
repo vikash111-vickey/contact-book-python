@@ -89,6 +89,5 @@ python -m unittest discover -s tests -v
 
 ## Author
 
-Yukthashree G R
-
+VIKASH M
 Computer Science and Engineering (AI & ML)
